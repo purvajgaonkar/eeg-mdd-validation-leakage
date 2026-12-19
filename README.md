@@ -1,11 +1,10 @@
 # Beyond Patient-versus-Control: Validation, Data Leakage, and Explainability in EEG Mental-Health AI
 
-Camera-ready reproducibility package for the empirical EEG benchmark on the public **Mumtaz et al. (2016)** Major Depressive Disorder (MDD) vs. Healthy Controls resting-state EEG dataset.
+Reproducibility package for the empirical EEG benchmark on the public **Mumtaz et al. (2016)** Major Depressive Disorder (MDD) vs. Healthy Controls resting-state EEG dataset.
 
-> **Repository & Archive Placeholders (replace upon camera-ready release):**
-> - **GitHub URL:** `https://github.com/<OWNER>/<REPO_PLACEHOLDER>`
-> - **Zenodo Archive URL:** `https://zenodo.org/records/<ZENODO_RECORD_ID_PLACEHOLDER>`
-> - **Code DOI:** `10.5281/zenodo.<ZENODO_DOI_PLACEHOLDER>`
+**Code:** https://github.com/purvajgaonkar/eeg-mdd-validation-leakage
+
+**Paper:** Beyond Patient-versus-Control: Validation, Data Leakage, and Explainability in EEG Mental-Health AI (AIMH workshop, CARES 2027 )
 
 ---
 
@@ -13,7 +12,7 @@ Camera-ready reproducibility package for the empirical EEG benchmark on the publ
 
 - **Raw EEG files are NOT included in this repository.** All `.edf` recordings are fetched directly from Figshare at runtime.
 - **Dataset:** Mumtaz, W. (2016). *MDD Patients and Healthy Controls EEG Data (New)*. Figshare Dataset (Article ID `4244171`). DOI: `https://doi.org/10.6084/m9.figshare.4244171.v2`.
-- **Dataset License (verified via Figshare REST API — discrepancy flagged):** Querying `https://api.figshare.com/v2/articles/4244171` (both `v1` and `v2`) returns `is_public: true` and `license: {"value": null, "name": null, "url": null}`, meaning no explicit Creative Commons license tag (such as `CC-BY-4.0`) is populated in the Figshare API metadata. Although the pre-camera-ready manuscript Ethics statement previously cited `CC-BY-4.0`, that license tag could not be confirmed from the Figshare API (and the HTML landing page returned HTTP `202` WAF challenge to non-browser clients). The camera-ready Ethics statement should therefore describe the dataset simply as a *publicly available, de-identified Figshare dataset (article 4244171)* without asserting `CC-BY-4.0` unless verified manually in a browser. Users must verify reuse terms directly on `https://figshare.com/articles/dataset/EEG_Data_New/4244171` before redistribution.
+- **Dataset License (verified via Figshare REST API — discrepancy flagged):** Querying `https://api.figshare.com/v2/articles/4244171` (both `v1` and `v2`) returns `is_public: true` and `license: {"value": null, "name": null, "url": null}`, meaning no explicit Creative Commons license tag (such as `CC-BY-4.0`) is populated in the Figshare API metadata. The dataset is therefore described here as a *publicly available, de-identified Figshare dataset (article 4244171)*, and no specific license is asserted. Users must verify reuse terms directly on `https://figshare.com/articles/dataset/EEG_Data_New/4244171` before redistribution.
 - **Unavailable Upstream Files (HTTP 404):** Out of `64` Eyes-Closed (`EC`) `.edf` files listed in Figshare article `4244171` (`34` MDD, `30` Healthy Controls), `6` files consistently return `HTTP 404` with empty server-side `computed_md5` checksums and are excluded and logged in `logs/download_log.json`:
   - `H S12 EC.edf`
   - `H S18 EC.edf`
@@ -53,8 +52,8 @@ repo/
 ├── README.md                              # This file
 ├── RECONCILIATION.md                      # Exact comparison vs. paper Table 3 (52 checks)
 ├── STATS.md                               # Nadeau-Bengio & subject-bootstrap inference summary
-├── SUMMARY.md                             # Camera-ready Phase 1 verification summary
-├── SUMMARY2.md                            # Camera-ready Phase 2 ablation & license summary
+├── SUMMARY.md                             # Verification summary (phase 1)
+├── SUMMARY2.md                            # Ablation & license summary (phase 2)
 ├── fold_indices.json                      # Exact L0/L2 fold splits, epoch->subject map, seed=42
 ├── requirements.txt                       # Pinned Python package versions
 ├── results_ablation_per_fold.csv          # 500 per-fold rows across Original L2 & Ablations 1-4
@@ -73,6 +72,7 @@ repo/
     ├── download_data.py
     ├── run_camera_ready.py
     ├── run_ablations.py
+    ├── apply_cameraready_edits.py        # applies the camera-ready revisions to the manuscript
     ├── make_camera_ready_figures.py
     └── run_all.py
 ```
