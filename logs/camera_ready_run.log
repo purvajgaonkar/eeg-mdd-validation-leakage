@@ -1,0 +1,45 @@
+Loaded 30 MDD (1768 epochs) + 28 HC (1680 epochs) = 58 subjects, 3448 epochs, 98 features. Skipped: 0
+Runtime assertions PASSED: all 25 L2 folds have 0 subject overlap; all 25 L0 folds mix subjects.
+Saved D:\NIT Goa Conference\repo\fold_indices.json
+Re-running L0 and L2 for Logistic Regression...
+Re-running L0 and L2 for Random Forest...
+Re-running L0 and L2 for RBF-SVM...
+Re-running L0 and L2 for MLP...
+Saved D:\NIT Goa Conference\repo\results_per_fold.csv (200 rows)
+Saved D:\NIT Goa Conference\repo\RECONCILIATION.md (all_match=True)
+Computing Nadeau-Bengio corrected t-tests, subject-level bootstrap 95% CIs, and effect sizes...
+Saved D:\NIT Goa Conference\repo\stats_table.csv
+Saved D:\NIT Goa Conference\repo\STATS.md
+Running Task 5a (100 subject permutations, 5-fold L2) & Task 5c (25-fold 4-model stability) across 14 joblib workers...
+  [5a progress] 10/100 permutations done (372.0s)
+  [5a progress] 20/100 permutations done (482.2s)
+  [5a progress] 30/100 permutations done (592.9s)
+  [5a progress] 40/100 permutations done (599.9s)
+  [5a progress] 50/100 permutations done (708.6s)
+  [5a progress] 60/100 permutations done (822.0s)
+  [5a progress] 70/100 permutations done (829.1s)
+  [5a progress] 80/100 permutations done (937.1s)
+  [5a progress] 90/100 permutations done (1034.9s)
+  [5a progress] 100/100 permutations done (1064.5s)
+  [5c progress] 20/100 stability folds done (1076.1s)
+  [5c progress] 40/100 stability folds done (1245.4s)
+  [5c progress] 60/100 stability folds done (1573.3s)
+  [5c progress] 80/100 stability folds done (1807.1s)
+  [5c progress] 100/100 stability folds done (1807.1s)
+  [5a] Logistic Regression: null mean=49.48% ± 4.96% [40.51%, 60.54%], empirical p=0.0099
+  [5a] Random Forest: null mean=49.72% ± 5.51% [40.39%, 59.43%], empirical p=0.0099
+  [5a] RBF-SVM: null mean=50.12% ± 5.58% [39.20%, 60.13%], empirical p=0.0099
+  [5a] MLP: null mean=50.04% ± 5.38% [40.22%, 60.03%], empirical p=0.0099
+Running Task 5b: Confound-only baseline (duration_s, n_rejected_epochs, n_clean_epochs)...
+  [5b test] duration_s: MDD=294.00±24.12, HC=305.82±17.43, Welch p=0.0362, MW-U p=0.0018
+  [5b test] n_rejected_epochs: MDD=3.80±5.99, HC=1.25±2.89, Welch p=0.0430, MW-U p=0.0143
+  [5b test] n_clean_epochs: MDD=69.40±7.86, HC=74.93±5.29, Welch p=0.0027, MW-U p=0.0004
+  [5b model] Logistic Regression: Confound-only L2 BAcc = 68.28% ± 11.31%, AUROC = 0.772
+  [5b model] Random Forest: Confound-only L2 BAcc = 64.06% ± 13.52%, AUROC = 0.713
+  [5b model] RBF-SVM: Confound-only L2 BAcc = 66.34% ± 9.49%, AUROC = 0.736
+  [5b model] MLP: Confound-only L2 BAcc = 65.12% ± 11.52%, AUROC = 0.704
+  [5c] Logistic Regression: Real Jaccard=0.206±0.116 (95% CI [0.193, 0.219]), Perm Jaccard=0.107±0.080; Real rho=0.281±0.134, Perm rho=0.134±0.145
+  [5c] Random Forest: Real Jaccard=0.185±0.135 (95% CI [0.169, 0.200]), Perm Jaccard=0.103±0.067; Real rho=0.225±0.148, Perm rho=0.077±0.109
+  [5c] RBF-SVM: Real Jaccard=0.159±0.099 (95% CI [0.148, 0.171]), Perm Jaccard=0.097±0.083; Real rho=0.161±0.150, Perm rho=0.097±0.134
+  [5c] MLP: Real Jaccard=0.169±0.110 (95% CI [0.157, 0.182]), Perm Jaccard=0.083±0.076; Real rho=0.167±0.155, Perm rho=0.074±0.126
+Saved D:\NIT Goa Conference\repo\sanity_checks.json in 1813.3s

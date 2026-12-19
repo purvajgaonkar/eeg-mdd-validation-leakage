@@ -1,0 +1,27 @@
+Verified exact alignment with fold_indices.json: 3448 epochs, 98 features.
+Ablation_4_Matched_Subset: rule duration_s in [292.0, 303.0] & n_clean_epochs in [60, 75] -> N=51 (27 MDD, 24 HC), 3060 epochs.
+Executing 20 ablation tasks across 10 joblib workers...
+  [1/20] Original_L2 | Logistic Regression: BAcc=84.97±7.40%, AUROC_OOF=0.917 (82.6s)
+  [2/20] Original_L2 | Random Forest: BAcc=87.18±5.67%, AUROC_OOF=0.935 (296.8s)
+  [3/20] Original_L2 | RBF-SVM: BAcc=86.22±6.33%, AUROC_OOF=0.921 (296.8s)
+  [4/20] Original_L2 | MLP: BAcc=87.98±6.72%, AUROC_OOF=0.943 (296.8s)
+  [5/20] Ablation_1_NoGamma_NoFAA | Logistic Regression: BAcc=79.88±7.59%, AUROC_OOF=0.882 (296.8s)
+  [6/20] Ablation_1_NoGamma_NoFAA | Random Forest: BAcc=80.91±6.47%, AUROC_OOF=0.881 (296.8s)
+  [7/20] Ablation_1_NoGamma_NoFAA | RBF-SVM: BAcc=80.89±5.98%, AUROC_OOF=0.875 (296.8s)
+  [8/20] Ablation_1_NoGamma_NoFAA | MLP: BAcc=80.87±6.76%, AUROC_OOF=0.881 (296.8s)
+  [9/20] Ablation_2_EEG_Plus_Meta | Logistic Regression: BAcc=86.31±7.41%, AUROC_OOF=0.936 (296.8s)
+  [10/20] Ablation_2_EEG_Plus_Meta | Random Forest: BAcc=86.11±5.97%, AUROC_OOF=0.934 (310.8s)
+  [11/20] Ablation_2_EEG_Plus_Meta | RBF-SVM: BAcc=87.26±7.49%, AUROC_OOF=0.935 (310.8s)
+  [12/20] Ablation_2_EEG_Plus_Meta | MLP: BAcc=88.08±6.72%, AUROC_OOF=0.953 (310.8s)
+  [13/20] Ablation_3_EEG_Residualised | Logistic Regression: BAcc=76.41±11.39%, AUROC_OOF=0.860 (310.8s)
+  [14/20] Ablation_3_EEG_Residualised | Random Forest: BAcc=78.12±6.61%, AUROC_OOF=0.882 (365.4s)
+  [15/20] Ablation_3_EEG_Residualised | RBF-SVM: BAcc=79.48±6.31%, AUROC_OOF=0.868 (365.4s)
+  [16/20] Ablation_3_EEG_Residualised | MLP: BAcc=79.81±7.27%, AUROC_OOF=0.888 (365.4s)
+  [17/20] Ablation_4_Matched_Subset | Logistic Regression: BAcc=83.16±7.52%, AUROC_OOF=0.900 (365.4s)
+  [18/20] Ablation_4_Matched_Subset | Random Forest: BAcc=84.74±8.38%, AUROC_OOF=0.918 (365.4s)
+  [19/20] Ablation_4_Matched_Subset | RBF-SVM: BAcc=84.35±8.25%, AUROC_OOF=0.898 (365.4s)
+  [20/20] Ablation_4_Matched_Subset | MLP: BAcc=85.73±8.16%, AUROC_OOF=0.926 (365.4s)
+Saved D:\NIT Goa Conference\repo\results_ablation_per_fold.csv (500 rows)
+Original_L2 bit-identical match with results_per_fold.csv verified.
+Running Check 5: Within-class Spearman correlations (Original_L2 and Residualised)...
+Saved D:\NIT Goa Conference\repo\ABLATION.md in 365.8s

@@ -1,0 +1,8 @@
+mne==1.13.2
+numpy==2.4.4
+scipy==1.16.2
+scikit-learn==1.7.2
+pandas==3.0.2
+matplotlib==3.10.8
+requests==2.32.4
+python-docx==1.2.0
